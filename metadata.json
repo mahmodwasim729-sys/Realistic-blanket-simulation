@@ -1,0 +1,6 @@
+{
+  "name": "محاكي البطانية",
+  "description": "محاكي فيزيائي واقعي لتحريك البطانية والأقمشة مع تأثيرات الإضاءة والظلال والرياح ثلاثية الأبعاد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

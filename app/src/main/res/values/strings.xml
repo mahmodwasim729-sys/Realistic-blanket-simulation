@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">محاكي البطانية</string>
+
+    <!-- Fabric Presets -->
+    <string name="fabric_velvet">مخمل ملكي</string>
+    <string name="fabric_quilted">صوف مبطن</string>
+    <string name="fabric_silk">حرير سائل</string>
+    <string name="fabric_plaid">قطن كاروهات</string>
+    <string name="fabric_fleece">فرو دافئ</string>
+
+    <!-- Scene Modes -->
+    <string name="scene_top_curtain">تعليق علوي</string>
+    <string name="scene_corners">من الزوايا</string>
+    <string name="scene_cushion">فوق وسادة</string>
+    <string name="scene_free_bed">إسقاط حر</string>
+
+    <!-- Top Controls & Hints -->
+    <string name="action_wind">النسيم</string>
+    <string name="action_tilt">الإمالة</string>
+    <string name="action_reset">فرد</string>
+    <string name="action_gust">هبة رياح</string>
+    <string name="action_settings">الخصائص</string>
+    <string name="hint_touch_blanket">اسحب أو حرّك أي جزء من البطانية بإصبعك</string>
+    <string name="hint_cushion_drag">حرّك الوسادة أو اسحب البطانية فوقها</string>
+
+    <!-- Physics Sheet Controls -->
+    <string name="sheet_title">خصائص الفيزياء والإضاءة</string>
+    <string name="label_scene_mode">وضع التعليق والمشهد</string>
+    <string name="label_wind_strength">قوة الرياح والنسيم</string>
+    <string name="label_wind_direction">اتجاه الرياح</string>
+    <string name="label_gravity">قوة الجاذبية</string>
+    <string name="label_softness">ليونة القماش</string>
+    <string name="label_light_angle">زاوية الإضاءة</string>
+    <string name="label_show_mesh">عرض شبكة الفيزياء</string>
+    <string name="label_tassels">شراشيب الحافة</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_shake">نفض البطانية</string>
+</resources>
